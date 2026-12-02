@@ -76,7 +76,7 @@ export const Footer: React.FC<FooterProps> = ({ setCurrentView }) => {
               <div className="flex items-start space-x-2">
                 <MapPin className="w-3.5 h-3.5 text-amber-400 mt-0.5 shrink-0" />
                 <p className="text-blue-100 leading-snug">
-                  40 Upper Dickson Rd, Singapore 207498, Singapore
+                  53 Kerbau Road, Singapore 219177, Singapore
                 </p>
               </div>
               <div className="flex items-center space-x-2 pt-1">

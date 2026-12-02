@@ -143,7 +143,7 @@ export async function generateQuotationPDF(data: QuotationData): Promise<Buffer>
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(7.5);
   doc.setTextColor(TEXT_DARK[0], TEXT_DARK[1], TEXT_DARK[2]);
-  doc.text('40 Upper Dickson Rd, Singapore 207498  |  Phone: +65 9697 4165', rightX, headerTopY + 18.5, { align: 'right' });
+  doc.text('53 Kerbau Road, Singapore 219177  |  Phone: +65 9697 4165', rightX, headerTopY + 18.5, { align: 'right' });
   doc.text('Email: jsankar@jaioctginspection.com  |  Website: www.jaioctginspection.com', rightX, headerTopY + 23, { align: 'right' });
 
   // Header Divider
@@ -455,7 +455,7 @@ export async function generateQuotationPDF(data: QuotationData): Promise<Buffer>
   doc.setFontSize(6.5);
   doc.setTextColor(255, 255, 255);
   doc.text(
-    'JAI OCTG Inspection Services Pte Ltd • 40 Upper Dickson Rd, Singapore 207498 • Phone: +65 9697 4165 • Web: www.jaioctginspection.com',
+    'JAI OCTG Inspection Services Pte Ltd • 53 Kerbau Road, Singapore 219177 • Phone: +65 9697 4165 • Web: www.jaioctginspection.com',
     pageWidth / 2,
     footerY + 3.2,
     { align: 'center' }

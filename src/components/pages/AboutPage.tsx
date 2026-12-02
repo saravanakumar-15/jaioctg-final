@@ -143,7 +143,7 @@ export const AboutPage: React.FC = () => {
               </div>
               <p className="text-amber-300 text-xs font-bold italic">Precision in Inspection. Confidence in Quality.</p>
               <p className="text-blue-100 text-xs leading-relaxed">
-                40 Upper Dickson Rd, Singapore 207498, Singapore
+                53 Kerbau Road, Singapore 219177, Singapore
               </p>
               <div className="pt-2 flex flex-wrap items-center justify-center gap-4 text-xs font-mono text-amber-300 border-t border-[#2353A1]">
                 <a href="tel:+6596974165" className="hover:underline">Mobile: +65 9697 4165</a>

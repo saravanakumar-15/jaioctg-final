@@ -353,7 +353,7 @@ Our technical team will review the submitted inspection requirements and get bac
 
 Regards,
 JAI OCTG Inspection Services Pte Ltd
-40 Upper Dickson Rd, Singapore 207498
+53 Kerbau Road, Singapore 219177
 Phone: +65 9697 4165
 Website: https://www.jaioctginspection.com`;
 
@@ -435,7 +435,7 @@ Website: https://www.jaioctginspection.com`;
       </div>
 
       <div style="background-color: #f1f5f9; padding: 14px 24px; font-size: 11px; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0;">
-        <p style="margin: 0;">40 Upper Dickson Rd, Singapore 207498 &bull; Phone: +65 9697 4165 &bull; <a href="https://www.jaioctginspection.com" style="color: #2154A5; text-decoration: none;">www.jaioctginspection.com</a></p>
+        <p style="margin: 0;">53 Kerbau Road, Singapore 219177 &bull; Phone: +65 9697 4165 &bull; <a href="https://www.jaioctginspection.com" style="color: #2154A5; text-decoration: none;">www.jaioctginspection.com</a></p>
       </div>
     </div>
   `;
@@ -794,7 +794,7 @@ For urgent inquiries, please contact us at +65 9697 4165.
 
 Regards,
 JAI OCTG Inspection Services Pte Ltd
-40 Upper Dickson Rd, Singapore 207498
+53 Kerbau Road, Singapore 219177
 Phone: +65 9697 4165
 Website: https://www.jaioctginspection.com`;
 
@@ -841,7 +841,7 @@ Website: https://www.jaioctginspection.com`;
       </div>
 
       <div style="background-color: #f1f5f9; padding: 16px 28px; font-size: 11px; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0;">
-        <p style="margin: 0;">JAI OCTG Inspection Services Pte Ltd &bull; 40 Upper Dickson Rd, Singapore 207498</p>
+        <p style="margin: 0;">JAI OCTG Inspection Services Pte Ltd &bull; 53 Kerbau Road, Singapore 219177</p>
         <p style="margin: 4px 0 0 0;"><a href="https://www.jaioctginspection.com" style="color: #2154A5; text-decoration: none;">www.jaioctginspection.com</a></p>
       </div>
     </div>

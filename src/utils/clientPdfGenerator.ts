@@ -233,7 +233,7 @@ export async function generateClientQuotationPDF(data: ClientQuotationData): Pro
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(7.5);
   doc.setTextColor(TEXT_DARK[0], TEXT_DARK[1], TEXT_DARK[2]);
-  doc.text('40 Upper Dickson Rd, Singapore 207498  |  Phone: +65 9697 4165', rightX, headerTopY + 18.5, { align: 'right' });
+  doc.text('53 Kerbau Road, Singapore 219177  |  Phone: +65 9697 4165', rightX, headerTopY + 18.5, { align: 'right' });
   doc.text('Email: jsankar@jaioctginspection.com  |  Website: www.jaioctginspection.com', rightX, headerTopY + 23, { align: 'right' });
 
   // Header Divider

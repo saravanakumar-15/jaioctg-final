@@ -101,7 +101,7 @@ export const ContactPage: React.FC = () => {
                   <div className="space-y-0.5">
                     <p className="text-[11px] uppercase font-bold text-blue-200 tracking-wider">Registered / Operating Address</p>
                     <p className="text-sm font-semibold text-white leading-relaxed">
-                      40 Upper Dickson Rd, Singapore 207498, Singapore
+                      53 Kerbau Road, Singapore 219177, Singapore
                     </p>
                   </div>
                 </div>
